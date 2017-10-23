@@ -41,3 +41,24 @@ Retorno:
    }
 }
 ```
+
+# Obtendo cargos vinculados a uma lotação
+
+> GET
+
+### Endpoint: /v1/cargo/lotacao/id/{lotacao_id}/
+
+Retorno:
+
+```Javascript
+{
+   "success":true,
+   "data":{
+      "GovernancaAPI":{
+         "cargo_id":"{id}",
+         "cargo":"Título do cargo",
+         "cbo": "CBO"
+      }
+   }
+}
+```
