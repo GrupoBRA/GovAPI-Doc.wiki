@@ -25,7 +25,7 @@ Retorno:
 
 > GET
 
-### Endpoint: /v1/cargo/id/{cargo_id}/
+### Endpoint: /v1/cargo/{cargo_id}/
 
 Retorno:
 
@@ -46,7 +46,7 @@ Retorno:
 
 > GET
 
-### Endpoint: /v1/cargo/lotacao/id/{lotacao_id}/
+### Endpoint: /v1/cargo/lotacao/{lotacao_id}/
 
 Retorno:
 
