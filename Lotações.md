@@ -24,7 +24,7 @@ Retorno:
 
 > GET
 
-### Endpoint: /v1/lotacao/id/{lotacao_id}/
+### Endpoint: /v1/lotacao/{lotacao_id}/
 
 Retorno:
 
