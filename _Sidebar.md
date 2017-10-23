@@ -1,4 +1,4 @@
-* [Home](#)
-* [Lotações](#)
-  * [Obtendo lotações]()
-  * [Obtendo uma lotação]()
+* [Home](https://github.com/BRAConsultoria/GovernancaAPI-v2-Doc/wiki)
+* Lotações
+  * [Obtendo lotações](https://github.com/BRAConsultoria/GovernancaAPI-v2-Doc/wiki/Lota%C3%A7%C3%B5es#obtendo-as-lota%C3%A7%C3%B5es)
+  * [Obtendo uma lotação](https://github.com/BRAConsultoria/GovernancaAPI-v2-Doc/wiki/Lota%C3%A7%C3%B5es#obtendo-uma-lota%C3%A7%C3%A3o)
