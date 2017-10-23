@@ -54,11 +54,13 @@ Retorno:
 {
    "success":true,
    "data":{
-      "GovernancaAPI":{
-         "cargo_id":"{id}",
-         "cargo":"Título do cargo",
-         "cbo": "CBO"
-      }
+      "GovernancaAPI":[
+         {
+            "cargo_id":"{id}",
+            "cargo":"Título do cargo",
+            "cbo": "CBO"
+         }
+      ]
    }
 }
 ```
