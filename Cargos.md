@@ -64,3 +64,26 @@ Retorno:
    }
 }
 ```
+
+# Pesquisando os cargos por semelhança
+
+> GET
+
+### Endpoint: /v1/cargo/search/{needle}/
+
+Retorno:
+
+```Javascript
+{
+   "success":true,
+   "data":{
+      "GovernancaAPI":[
+         {
+            "cargo_id":"{id}",
+            "cargo":"Título do cargo",
+            "cbo": "CBO"
+         }
+      ]
+   }
+}
+```
