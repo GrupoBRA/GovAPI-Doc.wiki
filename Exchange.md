@@ -16,8 +16,6 @@ Header:
 
 > Authorizarion: Bearer {JWT}
 
-> Content-Checksum: {SHA1-Payload}
-
 Validação do body:
 
 - Pelo menos um dos campos devem ser informados;
