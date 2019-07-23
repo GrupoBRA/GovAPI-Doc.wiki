@@ -9,3 +9,4 @@
 * Grupos de cargos
   * Obtendo grupos de cargos
   * Obtendo os cargos vinculados a um grupo
+* [Exchange](https://github.com/GrupoBRA/GovAPI-Doc/wiki/Exchange)
