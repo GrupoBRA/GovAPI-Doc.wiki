@@ -18,6 +18,7 @@ Header:
 
 Validação do body:
 
+- Todos os campos devem ser informados;
 - Pelo menos um dos campos devem ser informados;
 - Informar "null" quando não for informado informação para algum campo
 
