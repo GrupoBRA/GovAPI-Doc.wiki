@@ -74,11 +74,9 @@ Retorno:
 {
    "success":true,
    "data":{
-      "GovernancaAPI":[
-         {
-            "lotacao_id":"{id}"
-         }
-      ]
+      "GovernancaAPI": {
+        "lotacao_id":"{id}"
+      }
    }
 }
 ```
