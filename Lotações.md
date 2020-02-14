@@ -12,7 +12,9 @@ Retorno:
       "GovernancaAPI":[
          {
             "lotacao_id":"{id}",
-            "lotacao":"Título da lotação"
+            "lotacao":"Título da lotação",
+            "uupfid": "{snowflake_id}",
+            "data_hora": "{%Y-%m-%d}"
          }
       ]
    }
@@ -31,7 +33,9 @@ Retorno:
    "data":{
       "GovernancaAPI":{
          "lotacao_id":"{id}",
-         "lotacao":"Título da lotação"
+         "lotacao":"Título da lotação",
+         "uupfid": "{snowflake_id}",
+         "data_hora": "{%Y-%m-%d}"
       }
    }
 }
@@ -50,7 +54,9 @@ Retorno:
       "GovernancaAPI":[
          {
             "lotacao_id":"{id}",
-            "lotacao":"Título da lotação"
+            "lotacao":"Título da lotação",
+            "uupfid": "{snowflake_id}",
+            "data_hora": "{%Y-%m-%d}"
          }
       ]
    }
