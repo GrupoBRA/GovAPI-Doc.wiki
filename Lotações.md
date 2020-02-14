@@ -1,8 +1,7 @@
+
 # Obtendo as lotações
 
-> GET
-
-### Endpoint: /v1/lotacao/
+### GET  /v1/lotacao/
 
 Retorno:
 
@@ -22,9 +21,7 @@ Retorno:
 
 # Obtendo uma lotação
 
-> GET
-
-### Endpoint: /v1/lotacao/{lotacao_id}/
+### GET /v1/lotacao/{lotacao_id}/
 
 Retorno:
 
@@ -42,9 +39,7 @@ Retorno:
 
 # Pesquisando as lotações por semelhança
 
-> GET
-
-### Endpoint: /v1/lotacao/search/{needle}/
+### GET /v1/lotacao/search/{needle}/
 
 Retorno:
 
@@ -61,3 +56,30 @@ Retorno:
    }
 }
 ```
+
+# Inserindo uma lotação
+
+### POST /v1/lotacao/
+Insere uma nova lotação para o oid do usuário logado
+
+Payload:
+```Javascript
+{
+	"lotacao": "(nome_lotação)",
+}
+```
+
+Retorno:
+```Javascript
+{
+   "success":true,
+   "data":{
+      "GovernancaAPI":[
+         {
+            "lotacao_id":"{id}"
+         }
+      ]
+   }
+}
+```
+> 201 | 403 | 406 | 409
