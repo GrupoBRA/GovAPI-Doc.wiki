@@ -1,8 +1,6 @@
 # Obtendo os cargos
 
-> GET
-
-### Endpoint: /v1/cargo/
+### GET /v1/cargo/
 
 Retorno:
 
@@ -15,6 +13,8 @@ Retorno:
             "cargo_id":"{id}",
             "cargo":"Título do cargo",
             "cbo": "CBO"
+            "uupfid": "{snowflake_id}",
+            "data_hora": "{%Y-%m-%d}"
          }
       ]
    }
@@ -23,9 +23,7 @@ Retorno:
 
 # Obtendo um cargo
 
-> GET
-
-### Endpoint: /v1/cargo/{cargo_id}/
+### GET /v1/cargo/{cargo_id}/
 
 Retorno:
 
@@ -36,7 +34,10 @@ Retorno:
       "GovernancaAPI":{
          "cargo_id":"{id}",
          "cargo":"Título do cargo",
-         "cbo": "CBO"
+         "cbo": "CBO",
+         "uupfid": "{snowflake_id}",
+         "data_hora": "{%Y-%m-%d}"
+
       }
    }
 }
@@ -67,9 +68,7 @@ Retorno:
 
 # Pesquisando os cargos por semelhança
 
-> GET
-
-### Endpoint: /v1/cargo/search/{needle}/
+### GET /v1/cargo/search/{needle}/
 
 Retorno:
 
@@ -81,9 +80,39 @@ Retorno:
          {
             "cargo_id":"{id}",
             "cargo":"Título do cargo",
-            "cbo": "CBO"
+            "cbo": "CBO",
+            "uupfid": "{snowflake_id}",
+            "data_hora": "{%Y-%m-%d}"
          }
       ]
    }
 }
 ```
+
+# Inserindo um cargo
+
+### POST /v1/cargo/
+Insere um novo cargo para o oid do usuário logado
+
+Payload:
+```Javascript
+{
+	"cargo": "(nome_lotação)",
+	"cbo": "(opcional)"
+}
+```
+
+Retorno:
+```Javascript
+{
+   "success":true,
+   "data":{
+      "GovernancaAPI":[
+         {
+            "cargo_id":"{id}"
+         }
+      ]
+   }
+}
+```
+> 201 | 403 | 406 | 409
