@@ -14,7 +14,7 @@ Retorno:
             "cargo":"Título do cargo",
             "cbo": "CBO"
             "uupfid": "{snowflake_id}",
-            "data_hora": "{%Y-%m-%d}"
+            "data_hora": "{%Y-%m-%d %H:%M-%S}"
          }
       ]
    }
@@ -36,7 +36,7 @@ Retorno:
          "cargo":"Título do cargo",
          "cbo": "CBO",
          "uupfid": "{snowflake_id}",
-         "data_hora": "{%Y-%m-%d}"
+         "data_hora": "{%Y-%m-%d %H:%M-%S}"
 
       }
    }
@@ -59,7 +59,9 @@ Retorno:
          {
             "cargo_id":"{id}",
             "cargo":"Título do cargo",
-            "cbo": "CBO"
+            "cbo": "CBO",
+            "uupfid": "{snowflake_id}",
+            "data_hora": "{%Y-%m-%d %H:%M-%S}"
          }
       ]
    }
@@ -82,7 +84,7 @@ Retorno:
             "cargo":"Título do cargo",
             "cbo": "CBO",
             "uupfid": "{snowflake_id}",
-            "data_hora": "{%Y-%m-%d}"
+            "data_hora": "{%Y-%m-%d %H:%M-%S}"
          }
       ]
    }
@@ -107,11 +109,10 @@ Retorno:
 {
    "success":true,
    "data":{
-      "GovernancaAPI":[
-         {
-            "cargo_id":"{id}"
-         }
-      ]
+      "GovernancaAPI":
+      {
+         "cargo_id":"{id}"
+      }
    }
 }
 ```
