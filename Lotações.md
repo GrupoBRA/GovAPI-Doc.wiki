@@ -87,3 +87,27 @@ Retorno:
 }
 ```
 > 201 | 403 | 406 | 409
+
+
+# Alterando uma lotação
+
+### PUT /v1/lotacao/{lotacao_id}/
+Altera o nome de uma lotação pela sua id
+
+Payload:
+```Javascript
+{
+	"lotacao": "(nome_lotação)",
+}
+```
+
+Retorno:
+> 200 | 403 | 406 | 409
+
+# Excluindo uma lotação
+
+### DEL /v1/lotacao/{lotacao_id}/
+Desativa um registro de lotação pela sua id
+
+Retorno:
+> 204 | 403 | 406 | 409
