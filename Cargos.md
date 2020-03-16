@@ -117,3 +117,26 @@ Retorno:
 }
 ```
 > 201 | 403 | 406 | 409
+
+
+# Alterando um cargo
+
+### PUT /v1/cargo/{cargo_id}/
+Altera os dados de um cargo pela sua id
+
+Payload:
+```Javascript
+{
+	"cargo": "(nome_cargo)",
+	"cbo": "(opcional)"
+}
+```
+> 200 | 403 | 406 | 409
+
+
+# Removendo um cargo
+
+### DEL /v1/cargo/{cargo_id}/
+Desativa a exibição de um cargo pela sua id
+
+> 204 | 403 | 406 | 409
