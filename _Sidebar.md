@@ -11,4 +11,5 @@
 * Grupos de cargos
   * Obtendo grupos de cargos
   * Obtendo os cargos vinculados a um grupo
+* [Consultado órgãos e entidades](https://github.com/GrupoBRA/GovAPI-Doc/wiki/Obtendo-%C3%B3rg%C3%A3os-e-entidades)
 * [Exchange](https://github.com/GrupoBRA/GovAPI-Doc/wiki/Exchange)
