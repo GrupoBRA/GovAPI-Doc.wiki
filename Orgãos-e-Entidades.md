@@ -11,7 +11,7 @@ Headers:
 Payload:
 ```Javascript
 {
-    "leg_cod": 2456,
+    "o_cod_id": 2456,
     "orgao": "Olinda, PE",
 }
 ```
