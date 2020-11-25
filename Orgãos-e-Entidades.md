@@ -12,7 +12,7 @@ Payload:
 ```Javascript
 {
     "leg_cod": 2456,
-	"orgao": "Olinda, PE",
+    "orgao": "Olinda, PE",
 }
 ```
 
@@ -21,9 +21,9 @@ Response:
 {
     "success": true,
     "data": {
-	    "GovAPI": {
-		    "oid": "{oid}"
-	    }
+        "GovAPI": {
+	    "oid": "{oid}"
+	}
     }
 }
 ```
@@ -45,10 +45,10 @@ Payload:
     "oid": "{oid}",
     "o_e_cod_id": 2456,
     "orgao_entidade_tipo": 1,
-	"cnpj": "12345678910123",
-	"fantasia": "Nome fantasia",
-	"razao_social": "Razao Social",
-	"data_fundacao": "YYYY-mm-dd"
+    "cnpj": "12345678910123",
+    "fantasia": "Nome fantasia",
+    "razao_social": "Razao Social",
+    "data_fundacao": "YYYY-mm-dd"
 }
 ```
 
@@ -57,9 +57,9 @@ Response:
 {
     "success": true,
     "data": {
-	    "GovAPI": {
-		    "oeid": "{oeid}"
-	    }
+	"GovAPI": {
+	    "oeid": "{oeid}"
+	}
     }
 }
 ```
@@ -77,10 +77,10 @@ Headers:
 Payload:
 ```Javascript
 {
-	"cnpj": "12345678910123",
-	"fantasia": "Nome fantasia",
-	"razao_social": "Razao Social",
-	"data_fundacao": "YYYY-mm-dd"
+    "cnpj": "12345678910123",
+    "fantasia": "Nome fantasia",
+    "razao_social": "Razao Social",
+    "data_fundacao": "YYYY-mm-dd"
 }
 ```
 
