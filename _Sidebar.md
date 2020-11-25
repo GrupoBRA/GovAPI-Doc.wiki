@@ -1,4 +1,5 @@
 * [Home](https://github.com/BRAConsultoria/GovernancaAPI-v2-Doc/wiki)
+* [Orgãos e Entidades](https://github.com/GrupoBRA/GovAPI-Doc/wiki/Org%C3%A3os-e-Entidades#org%C3%A3o)
 * Lotações
   * [Inserindo uma lotação](https://github.com/GrupoBRA/GovAPI-Doc/wiki/Lota%C3%A7%C3%B5es#inserindo-uma-lota%C3%A7%C3%A3o)
   * [Obtendo lotações](https://github.com/BRAConsultoria/GovAPI-Doc/wiki/Lota%C3%A7%C3%B5es#obtendo-as-lota%C3%A7%C3%B5es)
