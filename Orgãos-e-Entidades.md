@@ -11,7 +11,7 @@ Headers:
 Payload:
 ```Javascript
 {
-    "o_cod_id": 2456,
+    "o_leg_id": 2456,
     "orgao": "Olinda, PE",
 }
 ```
@@ -43,7 +43,7 @@ Payload:
 ```Javascript
 {
     "oid": "{oid}",
-    "o_e_cod_id": 2456,
+    "o_e_leg_id": 2456,
     "orgao_entidade_tipo": 1,
     "cnpj": "12345678910123",
     "fantasia": "Nome fantasia",
