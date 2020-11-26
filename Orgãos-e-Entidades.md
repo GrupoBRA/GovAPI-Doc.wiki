@@ -86,3 +86,53 @@ Payload:
 
 Retorno:
 > 200 | 400 | 406
+
+### POST /v1/orgao-entidade-id/
+Exchange para listar os orgaos e entidades
+
+ - Retornar 400 se os campos orgaos e entidades estiverem vazios
+ - Retornar 404 se nenhum orgao e entidade for encontrado
+
+Headers:
+> Authorization token
+
+Payload:
+```Javascript
+{
+    "orgaos": ["{oid}"],
+    "entidades": ["{oeid}"],
+}
+```
+
+Response:
+```Javascript
+{
+    "success": true,
+    "data": {
+	"GovAPI": {
+	    "orgaos": [
+		{
+		    "oid":  "3a95c3e244e390e7ca8ced6d3abc0b",
+		    "orgao":  "Lagoa do Carro, PE"
+		}
+	    ],
+	    "entidades": [
+                {
+		    "oeid":  "5e95767f1ac55f81c5c4dd9ae210e3",
+		    "nome":  "Prefeitura Municipal de Lagoa do Carro", // mesmo que razão social
+		    "tipo":  "Prefeitura",
+		    "pessoa_juridica":  {
+			"razao_social":  "Prefeitura Municipal de Lagoa do Carro",
+			"fantasia":  "Prefeitura Municipal de Lagoa do Carro",
+			"cnpj":  "40893778000191",
+			"fundacao":  "1900-01-01"
+		    }
+		}
+            ]
+	}
+    }
+}
+```
+
+Retorno:
+> 200 | 400 | 404
