@@ -21,7 +21,7 @@ Response:
 {
     "success": true,
     "data": {
-        "GovAPI": {
+        "GovernancaAPI": {
 	    "oid": "{oid}"
 	}
     }
@@ -57,7 +57,7 @@ Response:
 {
     "success": true,
     "data": {
-	"GovAPI": {
+	"GovernancaAPI": {
 	    "oeid": "{oeid}"
 	}
     }
@@ -109,7 +109,7 @@ Response:
 {
     "success": true,
     "data": {
-	"GovAPI": {
+	"GovernancaAPI": {
 	    "orgaos": [
 		{
 		    "oid":  "3a95c3e244e390e7ca8ced6d3abc0b",
