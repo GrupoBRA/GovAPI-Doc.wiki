@@ -68,7 +68,7 @@ Retorno:
 > 201 | 400 | 406
 
 
-### PUT /v1/orgao/{oeid}/
+### PUT /v1/entidade/{oeid}/
 Altera uma entidade
 
 Headers:
