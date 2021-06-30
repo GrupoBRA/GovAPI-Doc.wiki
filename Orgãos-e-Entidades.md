@@ -59,6 +59,29 @@ Response:
 Retorno:
 > 200 | 400 | 406
 
+### GET /v1/orgao/{oid}/
+Lista os dados de um órgão específico
+
+Headers:
+> Authorization token
+
+Response:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "GovernancaAPI": {
+      "oid": "{16-byte-hex}",
+      "orgao": "Olinda, PE",
+      "o_leg_id": "99"
+    }
+  }
+}
+```
+
+Retorno:
+> 200 | 400 | 406
+
 
 ### PUT /v1/orgao/{oid}/
 Altera um orgão
