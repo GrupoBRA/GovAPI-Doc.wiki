@@ -30,6 +30,36 @@ Retorno:
 > 201 | 400 | 406
 
 
+### GET /v1/orgao/search/{needle}/{offset}/{limit}/
+Lista e pequisa os órgãos existentes na base de dados, de forma paginada
+
+Headers:
+> Authorization token
+
+Response:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "GovernancaAPI": {
+      "orgaos": [
+        {
+          "oid": "{16-byte-hex}",
+          "orgao": "Olinda, PE",
+          "o_leg_id": "99"
+        }
+      ],
+      "total": 10,
+      "next": false
+    }
+  }
+}
+```
+
+Retorno:
+> 200 | 400 | 406
+
+
 ### PUT /v1/orgao/{oid}/
 Altera um orgão
 
