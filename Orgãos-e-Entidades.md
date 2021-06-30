@@ -29,7 +29,6 @@ Response:
 Retorno:
 > 201 | 400 | 406
 
-# Orgão
 
 ### PUT /v1/orgao/{oid}/
 Altera um orgão
