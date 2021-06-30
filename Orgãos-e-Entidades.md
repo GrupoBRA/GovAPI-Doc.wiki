@@ -9,20 +9,20 @@ Headers:
 Payload:
 ```Javascript
 {
-    "o_leg_id": 2456,
-    "orgao": "Olinda, PE",
+  "o_leg_id": 2456,
+  "orgao": "Olinda, PE",
 }
 ```
 
 Response:
 ```Javascript
 {
-    "success": true,
-    "data": {
-        "GovernancaAPI": {
-	    "oid": "{oid}"
-	}
+  "success": true,
+  "data": {
+    "GovernancaAPI": {
+      "oid": "{oid}"
     }
+  }
 }
 ```
 
@@ -31,7 +31,7 @@ Retorno:
 
 
 ### GET /v1/orgao/search/{needle}/{offset}/{limit}/
-Lista e pequisa os órgãos existentes na base de dados, de forma paginada
+Lista e pequisa os Órgãos existentes na base de dados, de forma paginada
 
 Headers:
 > Authorization token
@@ -46,7 +46,7 @@ Response:
         {
           "oid": "{16-byte-hex}",
           "orgao": "Olinda, PE",
-          "o_leg_id": "99"
+          "o_leg_id": 99
         }
       ],
       "total": 10,
@@ -57,10 +57,10 @@ Response:
 ```
 
 Retorno:
-> 200 | 400 | 406
+> 200 | 400 | 404 | 406
 
 ### GET /v1/orgao/{oid}/
-Lista os dados de um órgão específico
+Lista os dados de um Órgão específico
 
 Headers:
 > Authorization token
@@ -73,14 +73,14 @@ Response:
     "GovernancaAPI": {
       "oid": "{16-byte-hex}",
       "orgao": "Olinda, PE",
-      "o_leg_id": "99"
+      "o_leg_id": 99
     }
   }
 }
 ```
 
 Retorno:
-> 200 | 400 | 406
+> 200 | 400 | 404 | 406
 
 
 ### PUT /v1/orgao/{oid}/
@@ -101,7 +101,7 @@ Response:
 (Empty)
 
 Retorno:
-> 200 | 400 | 406 | 409
+> 200 | 400 | 405 | 406 | 409
 
 # Entidade
 
@@ -139,6 +139,66 @@ Response:
 Retorno:
 > 201 | 400 | 406
 
+### GET /v1/entidade/search/{needle}/{offset}/{limit}/
+Lista e pequisa as entidades existentes na base de dados, de forma paginada
+
+Headers:
+> Authorization token
+
+Response:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "GovernancaAPI": {
+      "entidades": [
+        {
+          "oid": "{16-byte-hex}",
+          "oeid": "{16-byte-hex}",
+          "o_e_leg_id": 199,
+          "orgao_entidade_tipo": 1,
+          "cnpj": "12345678910123",
+          "fantasia": "Nome fantasia",
+          "razao_social": "Razao Social",
+          "data_fundacao": "YYYY-mm-dd"
+        }
+      ],
+      "total": 10,
+      "next": false
+    }
+  }
+}
+```
+
+Retorno:
+> 200 | 400 | 404 | 406
+
+### GET /v1/entidade/{oeid}/
+Lista os dados de uma Entidade específico
+
+Headers:
+> Authorization token
+
+Response:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "GovernancaAPI": {
+      "oid": "{16-byte-hex}",
+      "o_e_leg_id": 199,
+      "orgao_entidade_tipo": 1,
+      "cnpj": "12345678910123",
+      "fantasia": "Nome fantasia",
+      "razao_social": "Razao Social",
+      "data_fundacao": "YYYY-mm-dd"
+    }
+  }
+}
+```
+
+Retorno:
+> 200 | 400 | 404 | 406
 
 ### PUT /v1/entidade/{oeid}/
 Altera uma entidade
@@ -179,30 +239,30 @@ Payload:
 Response:
 ```Javascript
 {
-    "success": true,
-    "data": {
-	"GovernancaAPI": {
-	    "orgaos": [
-		{
-		    "oid":  "3a95c3e244e390e7ca8ced6d3abc0b",
-		    "orgao":  "Lagoa do Carro, PE"
-		}
-	    ],
-	    "entidades": [
-                {
-		    "oeid":  "5e95767f1ac55f81c5c4dd9ae210e3",
-		    "nome":  "Prefeitura Municipal de Lagoa do Carro", // mesmo que razão social
-		    "tipo":  "Prefeitura",
-		    "pessoa_juridica":  {
-			"razao_social":  "Prefeitura Municipal de Lagoa do Carro",
-			"fantasia":  "Prefeitura Municipal de Lagoa do Carro",
-			"cnpj":  "40893778000191",
-			"fundacao":  "1900-01-01"
-		    }
-		}
-            ]
-	}
+  "success": true,
+  "data": {
+    "GovernancaAPI": {
+      "orgaos": [
+        {
+          "oid": "3a95c3e244e390e7ca8ced6d3abc0b",
+          "orgao": "Lagoa do Carro, PE"
+        }
+      ],
+      "entidades": [
+        {
+          "oeid": "5e95767f1ac55f81c5c4dd9ae210e3",
+          "nome": "Prefeitura Municipal de Lagoa do Carro",  // mesmo que razão social
+          "tipo": "Prefeitura",
+          "pessoa_juridica": {
+            "razao_social": "Prefeitura Municipal de Lagoa do Carro",
+            "fantasia": "Prefeitura Municipal de Lagoa do Carro",
+            "cnpj": "40893778000191",
+            "fundacao": "1900-01-01"
+          }
+        }
+      ]
     }
+  }
 }
 ```
 
