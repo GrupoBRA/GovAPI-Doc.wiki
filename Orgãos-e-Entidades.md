@@ -1,5 +1,3 @@
-
-
 # Orgão
 
 ### POST /v1/orgao/
@@ -30,6 +28,28 @@ Response:
 
 Retorno:
 > 201 | 400 | 406
+
+# Orgão
+
+### PUT /v1/orgao/{oid}/
+Altera um orgão
+
+Headers:
+> Authorization token
+
+Payload:
+```Javascript
+{
+    "o_leg_id": 2456,
+    "orgao": "Olinda, PE",
+}
+```
+
+Response:
+(Empty)
+
+Retorno:
+> 200 | 400 | 406 | 409
 
 # Entidade
 
